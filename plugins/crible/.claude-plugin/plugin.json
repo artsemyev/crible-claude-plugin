@@ -11,5 +11,6 @@
     "motion-design",
     "mcp",
     "adobe"
-  ]
+  ],
+  "repository": "https://github.com/artsemyev/crible-claude-plugin"
 }

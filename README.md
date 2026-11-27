@@ -1,7 +1,5 @@
 # Crible for Claude Code
 
-> **DRAFT: not published.** Prepared locally on 2026-11-27. Do not make this repository public or submit it to a directory until the open decisions in `PUBLISHING.md` are settled.
-
 Crible is an After Effects assistant that builds and edits **real, editable** projects: checkpoints before every change, rendered frame checks, and Restore. This plugin lets you use Crible from Claude Code instead of the Crible panel chat.
 
 ## What you need
@@ -15,7 +13,7 @@ Crible is an After Effects assistant that builds and edits **real, editable** pr
 In Claude Code:
 
 ```
-/plugin marketplace add <owner>/<this-repository>
+/plugin marketplace add artsemyev/crible-claude-plugin
 /plugin install crible@aapower
 ```
 
