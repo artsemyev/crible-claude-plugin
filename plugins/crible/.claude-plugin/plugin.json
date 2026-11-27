@@ -1,0 +1,15 @@
+{
+  "name": "crible",
+  "version": "0.1.0",
+  "description": "Crible for After Effects inside Claude Code: editable motion work with checkpoints, verified frames and Restore. Requires the Crible panel installed in After Effects and a Crible account.",
+  "author": {
+    "name": "AA Power"
+  },
+  "homepage": "https://aapower.co",
+  "keywords": [
+    "after-effects",
+    "motion-design",
+    "mcp",
+    "adobe"
+  ]
+}

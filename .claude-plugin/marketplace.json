@@ -1,0 +1,13 @@
+{
+  "name": "aapower",
+  "owner": { "name": "AA Power", "url": "https://aapower.co" },
+  "metadata": { "description": "Plugins by AA Power for Adobe creative apps" },
+  "plugins": [
+    {
+      "name": "crible",
+      "source": "./plugins/crible",
+      "description": "Crible for After Effects inside Claude Code: editable motion work with checkpoints, verified frames and Restore. Requires the Crible panel installed in After Effects and a Crible account (7-day free trial, then a one-time licence).",
+      "homepage": "https://aapower.co"
+    }
+  ]
+}
